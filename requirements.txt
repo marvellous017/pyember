@@ -1,0 +1,20 @@
+# PyEmber Requirements
+# ==================
+
+# Core requirements:
+pygame>=2.0.0    # For live wallpaper animations
+
+# Optional (for enhanced Island widgets):
+# psutil>=5.8.0    # System monitoring (CPU, memory, etc.)
+# python-dateutil# Date/time utilities
+
+# tkinter is built-in with Python 3.x - no install needed
+
+# To run full features:
+# pip install pygame
+
+# For CPU monitoring (optional):
+# pip install psutil
+
+# Basic setup:
+# python main.py
